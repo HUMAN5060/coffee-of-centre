@@ -1,0 +1,93 @@
+body {
+  font-family: "Fugaz One", sans-serif;
+  font-size: 40px;
+  color: #333333;
+  background-color: #f2e5e5;
+}
+
+h1,
+h2 {
+  color: #6a4c93;
+}
+
+h1 {
+  margin-left: 430px;
+}
+
+h2 {
+  margin-left: 600px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.logo i {
+  color: #6a4c93;
+  font-size: 120px;
+}
+
+.navigation ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.navigation a {
+  text-decoration: none;
+  font-size: 35px;
+  color: #6a4c93;
+}
+
+.navigation a:hover {
+  color: #581652;
+}
+
+.profil {
+  max-width: 150px;
+  display: block;
+  margin: 0 auto;
+  border-radius: 50%;
+  border: solid #6a4c93 5px;
+}
+
+p {
+  font-size: 40px;
+  margin-left: 200px;
+  margin-right: 200px;
+}
+
+li {
+  padding-left: 50px;
+}
+
+.mne {
+  border-radius: 50%;
+  border: solid #6a4c93 5px;
+}
+
+.buy {
+  width: 100px;
+  height: 40px;
+  border-radius: 15%;
+  font-size: 30px;
+  background-color: #6a4c93;
+}
+
+.linkcnt {
+  display: flex;
+  list-style: none;
+  text-decoration: none;
+  font-size: 100px;
+  gap: 40px;
+  margin-left: 450px;
+}
+
+.linkcnt a:hover {
+  color: #6a4c93;
+}
